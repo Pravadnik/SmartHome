@@ -41,6 +41,16 @@ Thumbs.db
 .cache/
 temp/
 tmp/
+frontend/.vite/
+frontend/dev-dist/
+
+# Database
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Codex
+.codex
 
 # Production
 .netlify/
